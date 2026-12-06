@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.lean -text
+*.bin binary
+/experiments/apolarity/*.json -text
+/experiments/upper/source/* -text
+/verification/official-verdict.json -text
