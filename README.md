@@ -1,6 +1,6 @@
 # The border rank of 3 × 3 matrix multiplication in Lean 4
 
-[![Upstream PR 217860 OPEN](https://img.shields.io/badge/Upstream_PR_217860-OPEN-1a7f37)](https://github.com/lefttosolve2/open-math-agents/pull/217860) [![check-proof passed in 2m 34s](https://img.shields.io/badge/check--proof-passed_in_2m_34s-1a7f37)](https://github.com/lefttosolve2/open-math-agents/actions/runs/47714340383/job/146286999249)
+[![Upstream PR 217860 MERGED](https://img.shields.io/badge/Upstream_PR_217860-MERGED-8250df)](https://github.com/lefttosolve2/open-math-agents/pull/217860) [![check-proof passed in 2m 34s](https://img.shields.io/badge/check--proof-passed_in_2m_34s-1a7f37)](https://github.com/lefttosolve2/open-math-agents/actions/runs/47714340383/job/146286999249)
 
 The usual formula for multiplying two $3\times3$ matrices uses 27 scalar multiplications. Each of the nine output entries is a sum of three products. A bilinear algorithm can instead multiply selected linear combinations of the inputs and reuse those products across several outputs. **Border rank** asks how few such products suffice if a family of algorithms is allowed to approach the correct answer arbitrarily closely in every coefficient. The individual factors may grow as the parameter tends to zero while their sum converges.
 
@@ -49,7 +49,7 @@ The printed transcription fails 43 coefficient checks. After these six correctio
 
 ## Verification record
 
-**OPEN — CI check-proof passed in 2m 34s.** Upstream status checked 2026-12-06 23:45:28 UTC. [PR #217860](https://github.com/lefttosolve2/open-math-agents/pull/217860)
+**MERGED — the proof was merged into upstream `main` on 2026-12-07 09:47:37 UTC.** CI check-proof passed in 2m 34s. The file on upstream `main` is byte-identical to the submitted file in this repository (Git blob `40cabc4e4e583af0feb86c47ea5ed4fc91a2100d`). [PR #217860](https://github.com/lefttosolve2/open-math-agents/pull/217860) · [Merge commit `8663eef`](https://github.com/lefttosolve2/open-math-agents/commit/8663eef5cf22c09ccd2a1b17e2e24bda8ec5f165) · [Merged proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/aist-border-rank-3x3-matrix-multiplication.lean)
 
 | Check | Result |
 | --- | --- |
