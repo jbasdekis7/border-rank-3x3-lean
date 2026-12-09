@@ -1,6 +1,6 @@
 # The border rank of 3 × 3 matrix multiplication in Lean 4
 
-[![Upstream PR 217860 MERGED](https://img.shields.io/badge/Upstream_PR_217860-MERGED-8250df)](https://github.com/lefttosolve2/open-math-agents/pull/217860) [![check-proof passed in 2m 34s](https://img.shields.io/badge/check--proof-passed_in_2m_34s-1a7f37)](https://github.com/lefttosolve2/open-math-agents/actions/runs/47714340383/job/146286999249)
+[![Upstream PR 217860 MERGED](https://img.shields.io/badge/Upstream_PR_217860-MERGED-8250df)](https://github.com/lefttosolve2/open-math-agents/pull/217860) [![check-proof passed in 2m 34s](https://img.shields.io/badge/check--proof-passed_in_2m_34s-1a7f37)](https://github.com/lefttosolve2/open-math-agents/actions/runs/47714340383/job/146286999249) [![DOI 10.6084/m9.figshare.35259685](https://img.shields.io/badge/DOI-10.6084%2Fm9.figshare.35259685-0969da)](https://doi.org/10.6084/m9.figshare.35259685)
 
 The usual formula for multiplying two $3\times3$ matrices uses 27 scalar multiplications. Each of the nine output entries is a sum of three products. A bilinear algorithm can instead multiply selected linear combinations of the inputs and reuse those products across several outputs. **Border rank** asks how few such products suffice if a family of algorithms is allowed to approach the correct answer arbitrarily closely in every coefficient. The individual factors may grow as the parameter tends to zero while their sum converges.
 
@@ -95,5 +95,13 @@ The harness checks the statement and proof digests, reproduces the submitted byt
 | [docs/](docs/) | [Mathematical derivation](docs/DERIVATION.md), [Lean audit](docs/LEAN_AUDIT.md), and [source errata](docs/ERRATA_AND_BUGS.md). |
 | [experiments/](experiments/) | Integer Laurent expansion, fixed-plane enumeration, direct triple ranks and compact incidence witness. |
 | [verification/](verification/) | Cross-platform verifier, separate Lean driver, axiom report and stock OMA verdict. |
+
+## How to cite
+
+Release v1.0.0 is archived on Figshare with a permanent DOI.
+
+> Basdekis, James (2026). *Lean 4 formalization of the complex border rank bracket 17 ≤ R̲(⟨3,3,3⟩) ≤ 20 for 3×3 matrix multiplication* (v1.0.0). figshare. Software. https://doi.org/10.6084/m9.figshare.35259685
+
+Machine-readable metadata is in [CITATION.cff](CITATION.cff). Please also cite the papers this formalizes, listed under [Prior art and attribution](#prior-art-and-attribution).
 
 The archive uses the Apache License, Version 2.0. [License](LICENSE) · [Attribution and source provenance](NOTICE.md)

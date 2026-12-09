@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this formalization or its verification code, cite it as below."
+type: software
+title: "Lean 4 formalization of the complex border rank bracket 17 ≤ R̲(⟨3,3,3⟩) ≤ 20 for 3×3 matrix multiplication"
+abstract: >-
+  A scheme-free Lean 4.33.1 formalization of the published bounds 17 <= border rank <= 20 for the 3 x 3
+  matrix multiplication tensor over the complex numbers, following Smirnov (2013) for the upper bound and
+  Conner, Harper and Landsberg (2023) for the lower bound. The archive holds the exact 200,342-byte proof
+  merged in lefttosolve2/open-math-agents pull request 217860, the 46 readable Lean modules that reproduce
+  it byte for byte, offline verifiers and a record of source errata. Only the standard axioms are used.
+authors:
+  - family-names: Basdekis
+    given-names: James
+    alias: jbasdekis7
+doi: "10.6084/m9.figshare.35259685"
+url: "https://doi.org/10.6084/m9.figshare.35259685"
+repository-code: "https://github.com/jbasdekis7/border-rank-3x3-lean"
+license: Apache-2.0
+version: "1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - border rank
+  - matrix multiplication
+  - border apolarity
+  - algebraic complexity
+  - Lean 4
+  - formal verification
